@@ -15,6 +15,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
 import { ResultsSummaryModal } from "@/components/ResultsSummaryModal";
 import { PrizeChecker } from "@/components/PrizeChecker";
+import { BetHistoryAnalyzer } from "@/components/BetHistoryAnalyzer";
 import { BetPricesCard } from "@/components/BetPricesCard";
 import { AdBanner } from "@/components/AdBanner";
 import { SpecialDrawModal } from "@/components/SpecialDrawModal";
@@ -423,6 +424,13 @@ const Index = () => {
           className="mb-8 sm:mb-12 animate-fade-in">
           <div className="max-w-lg mx-auto px-1">
             <PrizeChecker />
+          </div>
+        </section>
+
+        {/* AI bet history analyzer */}
+        <section className="mb-8 sm:mb-12 animate-fade-in">
+          <div className="max-w-lg mx-auto px-1">
+            <BetHistoryAnalyzer />
           </div>
         </section>
 

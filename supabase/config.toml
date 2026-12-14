@@ -2,3 +2,5 @@ project_id = "hpfwrxcfncielvbjmeiv"
 
 [functions.verify-age]
 verify_jwt = false
+[functions.analyze-bet]
+verify_jwt = false

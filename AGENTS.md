@@ -1,0 +1,1 @@
+- AI bet analysis: frequency/coincidence stats are computed client-side in src/lib/betAnalysis.ts (tested); the analyze-bet edge function only receives zod-validated numeric stats and asks the AI Gateway (via @lovable.dev/ai-gateway) for the explanation — keeps prompts free of user text and stats deterministic.
